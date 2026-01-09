@@ -1,0 +1,48 @@
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+    border: 4px solid black;
+}
+
+th,td {
+    border: 1.5px solid black;
+    padding: 10px;
+}
+
+#main {
+    background-color: whitesmoke;
+    color: #000;
+}
+
+th {
+    background-color: rgb(144, 194, 235);
+    color: white;
+    font-size: 20px;
+}
+
+td {
+    background-color:  whitesmoke;
+    color: #000;
+}
+
+.day {
+    background-color: rgb(144, 194, 235);
+}
+
+.lunch {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    background-color: skyblue;
+    color: white;
+    font-size: 20px;
+}
